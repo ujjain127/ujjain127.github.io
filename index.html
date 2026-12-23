@@ -74,6 +74,15 @@ footer .quick{display:flex;gap:7px 19px;flex-wrap:wrap}
  #about .portrait{order:-1;margin:0 auto 20px}
  #research article>svg,#research article>figure,#papers article>svg{display:none}
 }
+@media (min-width:681px){
+ body{width:min(92%,1280px)}
+ #about .portrait{max-width:324px}
+ article>svg{max-width:240px;justify-self:center}
+}
+@media (min-width:1100px){
+ #about p{font-size:17px}
+ article p,.build p{max-width:90ch}
+}
 </style></head>
 <body id="top">
 <header><nav><a href="#news">News</a><a href="#research">Research</a><a href="#papers">Papers</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#service">Service</a><a href="#contact">Contact</a></nav></header>
