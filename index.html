@@ -67,6 +67,13 @@ footer .quick{display:flex;gap:7px 19px;flex-wrap:wrap}
 .evplot div{display:flex;justify-content:space-between;align-items:baseline}
 .evplot i{display:block;height:9px;background:#265ba9;margin:5px 0 13px;border-radius:1px}
 .evplot small{font-size:13px;color:#45576d}
+@media (max-width:680px){
+ #about{display:flex;flex-direction:column;gap:0}
+ #about>div:first-child{display:contents}
+ #about h1{order:-2}
+ #about .portrait{order:-1;margin:0 auto 20px}
+ #research article>svg,#research article>figure,#papers article>svg{display:none}
+}
 </style></head>
 <body id="top">
 <header><nav><a href="#news">News</a><a href="#research">Research</a><a href="#papers">Papers</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#service">Service</a><a href="#contact">Contact</a></nav></header>
